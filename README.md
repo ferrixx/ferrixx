@@ -64,14 +64,14 @@ Hey, I'm **Justin** 👋 Writing code since 2013 and throwing parties whenever I
 
 ## 🤝 Connect
 
-<a href="https://ferrixx.de"><img src="https://img.shields.io/badge/Website-ferrixx.de-0d9488?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-<a href="https://github.com/ferrixx"><img src="https://img.shields.io/badge/GitHub-ferrixx-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://www.instagram.com/justin_i._"><img src="https://img.shields.io/badge/Instagram-justin__i.__-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="https://www.instagram.com/2fast_techno/"><img src="https://img.shields.io/badge/Instagram-2fast__techno-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram 2fast Techno" /></a>
-<a href="https://discord.gg/mDYH6G8"><img src="https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-<a href="https://www.youtube.com/channel/UCAU4m_RlJoD6-3PA2woHHXg"><img src="https://img.shields.io/badge/YouTube-ferrixx-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-<a href="https://www.twitch.tv/ferrixx"><img src="https://img.shields.io/badge/Twitch-ferrixx-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch" /></a>
-<a href="https://steamcommunity.com/id/ferrixx"><img src="https://img.shields.io/badge/Steam-ferrixx-000000?style=for-the-badge&logo=steam&logoColor=white" alt="Steam" /></a>
+<a href="https://ferrixx.de"><img src="assets/badges/website.svg" alt="Website ferrixx.de" /></a>
+<a href="https://github.com/ferrixx"><img src="assets/badges/github.svg" alt="GitHub ferrixx" /></a>
+<a href="https://www.instagram.com/justin_i._"><img src="assets/badges/instagram.svg" alt="Instagram justin_i._" /></a>
+<a href="https://www.instagram.com/2fast_techno/"><img src="assets/badges/instagram-2fast.svg" alt="Instagram 2fast_techno" /></a>
+<a href="https://discord.gg/mDYH6G8"><img src="assets/badges/discord.svg" alt="Discord Join" /></a>
+<a href="https://www.youtube.com/channel/UCAU4m_RlJoD6-3PA2woHHXg"><img src="assets/badges/youtube.svg" alt="YouTube ferrixx" /></a>
+<a href="https://www.twitch.tv/ferrixx"><img src="assets/badges/twitch.svg" alt="Twitch ferrixx" /></a>
+<a href="https://steamcommunity.com/id/ferrixx"><img src="assets/badges/steam.svg" alt="Steam ferrixx" /></a>
 
 ## 📊 GitHub Stats
 
