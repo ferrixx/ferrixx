@@ -1,66 +1,77 @@
 <div align="center">
-<img width="100%" height = "250px" src="https://cdn.pixabay.com/photo/2018/01/14/23/12/nature-3082832_1280.jpg" alt="cover" />
+  <img width="100%" src="assets/banner.svg" alt="FERRIXX · Event Organizer · Developer · DJ · Nightlife" />
+
+  <p>
+    <sub>📍 Brühl, near Cologne, Germany</sub>
+  </p>
+
+  <img src="https://komarev.com/ghpvc/?username=ferrixx&label=Profile%20views&color=0d9488&style=flat" alt="profile views" />
 </div>
 
-<h1> Hello Fellow < Developers/ >! <img src = "https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width = 50px> </h1>
-<p align='center'>
+---
 
-![visitors](https://visitor-badge.glitch.me/badge?page_id=ferrixx.ferrixx)
+## 🧑‍💻 About Me
 
-</p>
-<div size='20px'> Hi! My name is Justin 'ferrixx'. Thank You for taking the time to view my GitHub Profile :smile: 
+Hey, I'm **Justin** 👋 Writing code since 2013 and throwing parties whenever I can.
+
+- 🎧 **Nightlife & events:** I organize my own techno parties and play behind the decks as a DJ.
+- 💻 **Developer** for 12+ years: web, tools and backend stuff, preferably modular and config-driven.
+- 🛠️ **IT support** full-time, keeping systems and people running.
+- 🏠 **Self-hosting** at heart. Even if a service is free, I'd rather run it myself on my own server.
+- 🎵 Currently building a **self-hosted media platform** for friends with music, videos and offline playback. No ads, no algorithms.
+- 💬 Talk to me about **techno, homelabs, Linux, web dev or game servers**, or theme parks 🎢
+
+## 🌐 My Sites
+
+- 🔗 [ferrixx.de](https://ferrixx.de)
+- 🔗 [jippen.de](https://jippen.de) · [jippen.lol](https://jippen.lol)
+
+## 🧰 Tech Stack
+
+**Languages**<br>
+<img src="assets/icons/python.svg" width="40" title="Python" alt="Python" />
+<img src="assets/icons/javascript.svg" width="40" title="JavaScript" alt="JavaScript" />
+<img src="assets/icons/java.svg" width="40" title="Java" alt="Java" />
+<img src="assets/icons/cs.svg" width="40" title="C#" alt="C#" />
+<img src="assets/icons/cpp.svg" width="40" title="C++" alt="C++" />
+<img src="assets/icons/php.svg" width="40" title="PHP" alt="PHP" />
+<img src="assets/icons/html.svg" width="40" title="HTML" alt="HTML" />
+<img src="assets/icons/css.svg" width="40" title="CSS" alt="CSS" />
+<img src="assets/icons/bash.svg" width="40" title="Bash" alt="Bash" />
+<img src="assets/icons/powershell.svg" width="40" title="PowerShell" alt="PowerShell" />
+
+**Frameworks & Databases**<br>
+<img src="assets/icons/react.svg" width="40" title="React" alt="React" />
+<img src="assets/icons/nodejs.svg" width="40" title="Node.js" alt="Node.js" />
+<img src="assets/icons/bootstrap.svg" width="40" title="Bootstrap" alt="Bootstrap" />
+<img src="assets/icons/mysql.svg" width="40" title="MySQL" alt="MySQL" />
+
+**Infrastructure & Tools**<br>
+<img src="assets/icons/linux.svg" width="40" title="Linux" alt="Linux" />
+<img src="assets/icons/debian.svg" width="40" title="Debian" alt="Debian" />
+<img src="assets/icons/ubuntu.svg" width="40" title="Ubuntu" alt="Ubuntu" />
+<img src="assets/icons/windows.svg" width="40" title="Windows" alt="Windows" />
+<img src="assets/icons/docker.svg" width="40" title="Docker" alt="Docker" />
+<img src="assets/icons/nginx.svg" width="40" title="Nginx" alt="Nginx" />
+<img src="assets/icons/git.svg" width="40" title="Git" alt="Git" />
+<img src="assets/icons/github.svg" width="40" title="GitHub" alt="GitHub" />
+<img src="assets/icons/githubactions.svg" width="40" title="GitHub Actions" alt="GitHub Actions" />
+<img src="assets/icons/vscode.svg" width="40" title="VS Code" alt="VS Code" />
+
+## 🎢 Off-Screen
+
+🎡 Theme parks · 🌲 Nature · 🎮 Gaming · ⚙️ Tech in general
+
+## 🤝 Connect
+
+<a href="https://ferrixx.de"><img src="https://img.shields.io/badge/Website-ferrixx.de-0d9488?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+<a href="https://github.com/ferrixx"><img src="https://img.shields.io/badge/GitHub-ferrixx-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://x.com/ferrixx1"><img src="https://img.shields.io/badge/X-@ferrixx1-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+
+## 📊 GitHub Stats
+
+<div align="center">
+  <img src="assets/metrics.svg" alt="GitHub metrics" />
 </div>
 
-<h2> About Me <img src = "https://media0.giphy.com/media/KDDpcKigbfFpnejZs6/giphy.gif?cid=ecf05e47oy6f4zjs8g1qoiystc56cu7r9tb8a1fe76e05oty&rid=giphy.gif" width = 100px></h2>
-
-<img width="55%" align="right" alt="Github" src="https://raw.githubusercontent.com/onimur/.github/master/.resources/git-header.svg" />
-
-
-- 🔭 I’m currently working on Private Stuff
-
-- 🌱 I’m currently learning Java / JavaScript, C#, C++ 
-
-- 💬 Talk to me about Python, JavaScript, Java, React, HTML, CSS, PHP, SQL 
-
-<h2> Skills <img src = "https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width = 32px> </h2>
-<a href= https://github.com/ferrixx?tab=repositories&q=&type=&language=python&sort= > <img width ='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/python.svg'> </a>
-<a href= https://github.com/ferrixx?tab=repositories&q=&type=&language=reactjs&sort= > <img width ='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/reactjs.svg'> </a>
-<a href= https://github.com/ferrixx?tab=repositories&q=&type=&language=javascript&sort= > <img width ='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/javascript.svg'> </a>
-<a href= https://github.com/ferrixx?tab=repositories&q=&type=&language=c&sort= > <img width ='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/c.svg'> </a>
-<a href= https://github.com/ferrixx?tab=repositories&q=&type=&language=pytorch&sort= > <img width ='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/pytorch.svg'> </a>
-<a href= https://github.com/ferrixx?tab=repositories&q=&type=&language=bootstrap&sort= > <img width ='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/bootstrap.svg'> </a>
-<a href= https://github.com/ferrixx?tab=repositories&q=&type=&language=codepen&sort= > <img width ='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/codepen.svg'> </a>
-<a href= https://github.com/ferrixx?tab=repositories&q=&type=&language=css&sort= > <img width ='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/css.svg'> </a>
-<a href= https://github.com/ferrixx?tab=repositories&q=&type=&language=discord&sort= > <img width ='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/discord.svg'> </a>
-<a href= https://github.com/ferrixx?tab=repositories&q=&type=&language=csharp&sort= > <img width ='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/csharp.svg'> </a>
-<a href= https://github.com/ferrixx?tab=repositories&q=&type=&language=java&sort= > <img width ='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/java.svg'> </a>
-<a href= https://github.com/ferrixx?tab=repositories&q=&type=&language=spotify&sort= > <img width ='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/spotify.svg'> </a>
-<a href= https://github.com/ferrixx?tab=repositories&q=&type=&language=android&sort= > <img width ='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/android.svg'> </a>
-<a href= https://github.com/ferrixx?tab=repositories&q=&type=&language=team&sort= > <img width ='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/team.svg'> </a>
-<a href= https://github.com/ferrixx?tab=repositories&q=&type=&language=twitch&sort= > <img width ='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/twitch.svg'> </a>
-<a href= https://github.com/ferrixx?tab=repositories&q=&type=&language=youtube&sort= > <img width ='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/youtube.svg'> </a>
-<a href= https://github.com/ferrixx?tab=repositories&q=&type=&language=google&sort= > <img width ='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/google.svg'> </a>
-<a href= https://github.com/ferrixx?tab=repositories&q=&type=&language=github&sort= > <img width ='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/github.svg'> </a>
-<a href= https://github.com/ferrixx?tab=repositories&q=&type=&language=mysql&sort= > <img width ='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/mysql.svg'> </a>
-<a href= https://github.com/ferrixx?tab=repositories&q=&type=&language=html&sort= > <img width ='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/html.svg'> </a>
-<a href= https://github.com/ferrixx?tab=repositories&q=&type=&language=php&sort= > <img width ='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/php.svg'> </a>
-<a href= https://github.com/ferrixx?tab=repositories&q=&type=&language=chartjs&sort= > <img width ='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/chartjs.svg'> </a>
-<a href= https://github.com/ferrixx?tab=repositories&q=&type=&language=linux&sort= > <img width ='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/linux.svg'> </a>
-<a href= https://github.com/ferrixx?tab=repositories&q=&type=&language=photoshop&sort= > <img width ='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/photoshop.svg'> </a>
-<a href= https://github.com/ferrixx?tab=repositories&q=&type=&language=wordpress&sort= > <img width ='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/wordpress.svg'> </a>
-<a href= https://github.com/ferrixx?tab=repositories&q=&type=&language=stack-overflow&sort= > <img width ='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/stack-overflow.svg'> </a>
-
-
-<h2> Connect with me <img src='https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/handshake.gif' width="100px"> </h2>
-<a href = 'https://www.twitter.com/ferrixx1'> <img width = '32px' align= 'center' src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/twitter.svg"/></a> 
-<a href = 'https://www.github.com/ferrixx'> <img width = '32px' align= 'center' src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/github.svg"/></a> 
-
-
-
-<h2> My GitHub Stats <img src='https://media1.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif?cid=ecf05e47x2g034i9pzwtzzsd3xgg2w9nr94t4tflbbgo3008&rid=giphy.gif' width='32px'> </h2>
-
-![Metrics](https://metrics.lecoq.io/ferrixx?template=classic&config.timezone=America%2FToronto)
-
-
-
-<br>
+<sub>Icons: <a href="https://github.com/tandpfun/skill-icons">skill-icons</a> (MIT) · Fonts: Orbitron & Rajdhani (OFL) · Metrics generated daily by a GitHub Action</sub>
