@@ -67,6 +67,7 @@ Hey, I'm **Justin** 👋 Writing code since 2013 and throwing parties whenever I
 <a href="https://ferrixx.de"><img src="https://img.shields.io/badge/Website-ferrixx.de-0d9488?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
 <a href="https://github.com/ferrixx"><img src="https://img.shields.io/badge/GitHub-ferrixx-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://www.instagram.com/justin_i._"><img src="https://img.shields.io/badge/Instagram-justin__i.__-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://www.instagram.com/2fast_techno/"><img src="https://img.shields.io/badge/Instagram-2fast__techno-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram 2fast Techno" /></a>
 <a href="https://discord.gg/mDYH6G8"><img src="https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 <a href="https://www.youtube.com/channel/UCAU4m_RlJoD6-3PA2woHHXg"><img src="https://img.shields.io/badge/YouTube-ferrixx-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
 <a href="https://www.twitch.tv/ferrixx"><img src="https://img.shields.io/badge/Twitch-ferrixx-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch" /></a>
